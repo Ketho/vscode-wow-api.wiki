@@ -21,7 +21,7 @@ If you don't use a lot of [FrameXML](https://github.com/Ketho/vscode-wow-api/tre
 
 ## Completion: Show Params
 
-This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip (toggled with `Ctrl-Space`) might serve less of a purpose with this enabled.
+This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The suggestion details tooltip (toggled with `Ctrl-Space`) might serve less of a purpose with this enabled.
 
 ![image](https://user-images.githubusercontent.com/1073877/117556562-876cab80-b06a-11eb-9083-2b9fd96fe7f2.png)
 
