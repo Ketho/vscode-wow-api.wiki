@@ -51,8 +51,8 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip
 
 `Lua.hover.enumsLimit: 5` (default)
 
-![image](https://user-images.githubusercontent.com/1073877/117555646-458b3780-b061-11eb-985f-cdee250ca0b0.png)
+![image](https://user-images.githubusercontent.com/1073877/117557513-c7845c00-b073-11eb-997f-97fa15a32214.png)
 
 `Lua.hover.enumsLimit: 0` (changed)
 
-![image](https://user-images.githubusercontent.com/1073877/117555649-4ae88200-b061-11eb-85bd-d5db15e763b3.png)
+![image](https://user-images.githubusercontent.com/1073877/117557542-02868f80-b074-11eb-9fbc-a94ef5c630a4.png)
