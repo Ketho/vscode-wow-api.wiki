@@ -21,7 +21,7 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip
 
 ## Load Frame XML
 
-If you don't use a lot of FrameXML globals, disable this to declutter fuzzy search when completing code.
+If you don't use a lot of [FrameXML](https://github.com/Ketho/vscode-wow-api/tree/master/EmmyLua/FrameXML) globals, disable this to declutter fuzzy search when completing code.
 
 ![image](https://user-images.githubusercontent.com/1073877/117556593-dd415380-b06a-11eb-8c6c-b258fac7e051.png)
 
