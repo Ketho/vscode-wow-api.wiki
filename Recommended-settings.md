@@ -1,4 +1,4 @@
-## Version
+## Runtime: Version
 This setting is not enforced in case someone uses different Lua versions and did not enable this extension for only specific workspaces.
 
 * `"Lua.runtime.version": "Lua 5.1"` (default is 5.4)
@@ -19,7 +19,7 @@ If you don't use a lot of [FrameXML](https://github.com/Ketho/vscode-wow-api/tre
 
 ![image](https://user-images.githubusercontent.com/1073877/117556795-095dd400-b06d-11eb-8e82-bf08d3b7529b.png)
 
-## Show Params
+## Completion: Show Params
 
 This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip (toggled with `Ctrl-Space`) might serve less of a purpose with this enabled.
 
@@ -33,7 +33,7 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip
 
 ![image](https://user-images.githubusercontent.com/1073877/117556436-50e26100-b069-11eb-9b08-32ee98ef235d.png)
 
-## Display Context (enforced)
+## Completion: Display Context (enforced)
 
 ![image](https://user-images.githubusercontent.com/1073877/117556717-2e9e1280-b06c-11eb-8cde-48c594933933.png)
 
@@ -45,7 +45,7 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The context tooltip
 
 ![image](https://user-images.githubusercontent.com/1073877/117555531-5a1b0000-b060-11eb-915c-d3c5f43a1664.png)
 
-## Enums Limit (enforced)
+## Hover: Enums Limit (enforced)
 
 ![image](https://user-images.githubusercontent.com/1073877/117556752-80469d00-b06c-11eb-9458-5be73d2f95d1.png)
 
