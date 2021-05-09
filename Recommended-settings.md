@@ -13,11 +13,11 @@ If you don't use a lot of [FrameXML](https://github.com/Ketho/vscode-wow-api/tre
 
 `"wowAPI.emmyLua.loadFrameXML": true` (default)
 
-![image](https://user-images.githubusercontent.com/1073877/117556794-0662e380-b06d-11eb-80f7-30a28788ffc4.png)
+![image](https://user-images.githubusercontent.com/1073877/117556795-095dd400-b06d-11eb-8e82-bf08d3b7529b.png)
 
 `"wowAPI.emmyLua.loadFrameXML": false`
 
-![image](https://user-images.githubusercontent.com/1073877/117556795-095dd400-b06d-11eb-8e82-bf08d3b7529b.png)
+![image](https://user-images.githubusercontent.com/1073877/117556794-0662e380-b06d-11eb-80f7-30a28788ffc4.png)
 
 ## Completion: Show Params
 
