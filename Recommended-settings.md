@@ -25,11 +25,11 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The suggestion deta
 
 ![image](https://user-images.githubusercontent.com/1073877/117556562-876cab80-b06a-11eb-9083-2b9fd96fe7f2.png)
 
-`"Lua.hint.paramType": true` (default)
+`"Lua.completion.showParams": true` (default)
 
 ![image](https://user-images.githubusercontent.com/1073877/117556630-37421900-b06b-11eb-80de-4d1dac1802de.png)
 
-`"Lua.hint.paramType": false`
+`"Lua.completion.showParams": false`
 
 ![image](https://user-images.githubusercontent.com/1073877/117556436-50e26100-b069-11eb-9b08-32ee98ef235d.png)
 
