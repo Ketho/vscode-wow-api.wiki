@@ -44,15 +44,3 @@ This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The suggestion deta
 `"Lua.completion.displayContext": 0` (changed)
 
 ![image](https://user-images.githubusercontent.com/1073877/117555531-5a1b0000-b060-11eb-915c-d3c5f43a1664.png)
-
-## Hover: Enums Limit (enforced)
-
-![image](https://user-images.githubusercontent.com/1073877/117556752-80469d00-b06c-11eb-9458-5be73d2f95d1.png)
-
-`"Lua.hover.enumsLimit": 5` (default)
-
-![image](https://user-images.githubusercontent.com/1073877/117557513-c7845c00-b073-11eb-997f-97fa15a32214.png)
-
-`"Lua.hover.enumsLimit": 0` (changed)
-
-![image](https://user-images.githubusercontent.com/1073877/117557542-02868f80-b074-11eb-9fbc-a94ef5c630a4.png)
