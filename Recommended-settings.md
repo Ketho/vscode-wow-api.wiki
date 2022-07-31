@@ -18,17 +18,3 @@ If you don't use a lot of [FrameXML](https://github.com/Ketho/vscode-wow-api/tre
 `"wowAPI.emmyLua.loadFrameXML": false`
 
 ![image](https://user-images.githubusercontent.com/1073877/117556794-0662e380-b06d-11eb-80f7-30a28788ffc4.png)
-
-## Completion: Show Params
-
-This setting was added in `sumneko.lua` 1.21.0 (2021-05-07). The suggestion details tooltip (toggled with `Ctrl-Space`) might serve less of a purpose with this enabled.
-
-![image](https://user-images.githubusercontent.com/1073877/117556562-876cab80-b06a-11eb-9083-2b9fd96fe7f2.png)
-
-`"Lua.completion.showParams": true` (default)
-
-![image](https://user-images.githubusercontent.com/1073877/117556630-37421900-b06b-11eb-80de-4d1dac1802de.png)
-
-`"Lua.completion.showParams": false`
-
-![image](https://user-images.githubusercontent.com/1073877/117556436-50e26100-b069-11eb-9b08-32ee98ef235d.png)
