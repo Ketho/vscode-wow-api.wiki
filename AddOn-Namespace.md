@@ -16,3 +16,5 @@ local ns = select(2, ...)
 ns.bar = "world"
 ```
 ![](https://github.com/Ketho/vscode-wow-api/assets/1073877/ec0d7c95-201c-4b4a-a378-29b058df558a)
+
+The class name does not need to be unique unless there are multiple addons in your workspace, but it would still be a good practice.
