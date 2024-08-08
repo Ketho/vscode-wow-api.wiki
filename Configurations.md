@@ -1,4 +1,3 @@
-# Configurations
 To avoid loading for Lua projects not related to World of Warcraft, there are a couple of measures in place.
 
 ## Workspace detection
