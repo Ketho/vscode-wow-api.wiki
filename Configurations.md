@@ -14,4 +14,4 @@ The following LuaLS settings are automatically configured in the workspace by de
 - `Lua.runtime.version`
 - `Lua.runtime.builtin`
 
-![](https://github.com/user-attachments/assets/4e951db2-e6f8-4b1b-9eb7-675d5b1258c1)
+![](https://github.com/user-attachments/assets/c472369f-4e14-494b-8e90-7bc96f30af68)
