@@ -9,9 +9,12 @@ This extension will only activate when either:
 - the `Activate WoW API extension` command is used.
 
 ## Configuration scope
-The following LuaLS settings are automatically configured in the workspace by default. Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings) over user settings.
+The following LuaLS settings are automatically configured in the workspace by default.
 - `Lua.workspace.library`
 - `Lua.runtime.version`
 - `Lua.runtime.builtin`
 
 ![](https://github.com/user-attachments/assets/c472369f-4e14-494b-8e90-7bc96f30af68)
+
+Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings) over user settings. This means that any settings in the workspace will override the respective user setting.  
+Workspace and user settings are _not_ merged; either the workspace setting gets used (if it exists), or the user setting.
