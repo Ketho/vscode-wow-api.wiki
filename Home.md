@@ -1,1 +1,27 @@
-Welcome to the vscode-wow-api wiki!
+# Frequently Asked Questions
+## AddOn namespace
+The [AddOn namespace](https://warcraft.wiki.gg/wiki/Using_the_AddOn_namespace) needs to be annotated with [@class](https://luals.github.io/wiki/annotations/#class) in each file. This way the language server knows about the shared table and also allows you to mutate it.
+
+- `file1.lua`
+```lua
+---@class ns
+local ns = select(2, ...)
+
+ns.foo = "hello"
+```
+
+- `file2.lua`
+```lua
+---@class ns
+local ns = select(2, ...)
+
+ns.bar = "world"
+```
+![](https://github.com/Ketho/vscode-wow-api/assets/1073877/ec0d7c95-201c-4b4a-a378-29b058df558a)
+
+The class name does not need to be unique unless there are multiple addons in your workspace, but it would still be a good practice.
+
+## Deprecated API
+If you use deprecated APIs to support Classic, the warning and strikethrough can be removed by disabling its diagnostic.
+
+![](https://github.com/user-attachments/assets/4ce4630d-fc4f-409f-9133-981f142d61a1)
