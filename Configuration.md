@@ -18,4 +18,4 @@ The following LuaLS settings are automatically configured in the workspace by de
 
 Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
-- Empty arrays for a setting in the workspace counts as existing and would override the user setting.
+- Even empty arrays for a setting in the workspace count as existing and would override the user setting.
