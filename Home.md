@@ -22,6 +22,6 @@ ns.bar = "world"
 The class name does not need to be unique unless there are multiple addons in your workspace, but it would still be a good practice.
 
 ## Deprecated API
-If you use deprecated APIs to keep Classic support, the warning and strikethrough can be removed by disabling its diagnostic.
+If you intend to use deprecated APIs for Classic, the warning and strikethrough can be removed by disabling its diagnostic.
 
 ![](https://github.com/user-attachments/assets/710c5b4b-614a-4756-9d04-72119a7e0ad7)
