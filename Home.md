@@ -19,7 +19,7 @@ ns.bar = "world"
 ```
 ![](https://github.com/Ketho/vscode-wow-api/assets/1073877/ec0d7c95-201c-4b4a-a378-29b058df558a)
 
-The class name (e.g. `ns`) does not need to be unique unless there are multiple addons in your workspace, but it would still be a good practice.
+The class name (e.g. `ns`) does not need to be unique unless there are multiple addons in your workspace.
 
 ## Deprecated API
 If you intend to use deprecated APIs for Classic, the warning and strikethrough can be removed by disabling its diagnostic.
