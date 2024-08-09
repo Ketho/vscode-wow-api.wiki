@@ -6,7 +6,7 @@ This extension will only activate when either:
     - *details: a `settings.json` with `Lua.workspace.library` containing a path with the substring `wow-api` exists in the workspace.*
 - a [.toc](https://warcraft.wiki.gg/wiki/TOC_format) file exists.
     - *details: a `.toc` file with the `## Interface:` directive exists in the workspace.*
-- the `Activate WoW API extension` command is used.
+- the "Activate WoW API extension" command is used.
 
 ## Configuration scope
 The following LuaLS settings are automatically configured in the workspace by default.
