@@ -27,4 +27,4 @@ The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 
 Disabling the "Set Lua Runtime" option would be useful for users who also have normal Lua code (for e.g. tooling) in the workspace.
 
 >[!WARNING]
-Actually both Lua and WoW Lua will be loaded, instead of only the original Lua standard libraries. Ideally the [`Annotations/Lua`](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) path could be excluded by listing the other folders separately in `Lua.workspace.library`, but this is currently unsupported.
+Actually both Lua and WoW Lua will be loaded, instead of only the Lua standard libraries. Ideally the [`Annotations/Lua`](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) path could be excluded by listing the other folders separately in `Lua.workspace.library`, but this is currently unsupported.
