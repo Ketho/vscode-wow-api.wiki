@@ -23,7 +23,7 @@ Note that workspace settings have [precedence](https://code.visualstudio.com/doc
 ## Lua runtime
 The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 and disabling all its libraries in `Lua.runtime.builtin`, so the WoW Lua version can be loaded.
 
-### `luals.setLuaRuntime`
+### `wowAPI.luals.setLuaRuntime`
 Disabling the "Set Lua Runtime" option would be useful for users who also have normal Lua code (for e.g. tooling) in the workspace.
 
 >[!WARNING]
