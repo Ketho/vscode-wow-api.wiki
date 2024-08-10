@@ -25,3 +25,8 @@ The class name (e.g. `ns`) does not need to be unique unless there are multiple 
 If you intend to use deprecated APIs for Classic, the warning and strikethrough can be removed by disabling its diagnostic.
 
 ![](https://github.com/user-attachments/assets/710c5b4b-614a-4756-9d04-72119a7e0ad7)
+
+## Classic support
+There is currently no targeted support for Classic Era and Cataclysm Classic. But the hover tooltip will show the current flavors a function exists in.
+
+![](https://github.com/user-attachments/assets/c511f649-164f-4063-8f39-72bb1127b309)
