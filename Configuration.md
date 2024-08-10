@@ -21,10 +21,10 @@ Note that workspace settings have [precedence](https://code.visualstudio.com/doc
 - Even empty arrays for a setting in the workspace count as existing and would override the user setting.
 
 ## Lua runtime
-The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 and disabling all its libraries in `Lua.runtime.builtin`, so the [WoW Lua](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) version can be loaded.
+The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 and disabling all its libraries in `Lua.runtime.builtin`, so the WoW Lua version can be loaded.
 
 ### `luals.setLuaRuntime`
 Disabling the "Set Lua Runtime" option would be useful for users who also have normal Lua code (for e.g. tooling) in the workspace.
 
 >[!WARNING]
-Actually both Lua and WoW Lua will be loaded, instead of only the original Lua standard libraries. Ideally the `Annotations/Lua` path could be excluded by listing the other folders separately in `Lua.workspace.library`, but this is currently unsupported.
+Actually both Lua and WoW Lua will be loaded, instead of only the original Lua standard libraries. Ideally the [`Annotations/Lua`](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) path could be excluded by listing the other folders separately in `Lua.workspace.library`, but this is currently unsupported.
