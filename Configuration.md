@@ -19,3 +19,8 @@ The following LuaLS settings are automatically configured in the workspace by de
 Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays for a setting in the workspace count as existing and would override the user setting.
+
+## Lua runtime
+The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 and disabling all its libraries in `Lua.runtime.builtin`, so the [WoW Lua](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) version can be loaded.
+
+Disabling the "Set Lua Runtime" option is useful for users who have normal Lua code (for e.g. tooling) in the workspace, but not an ideal solution since actually both Lua and WoW Lua will be loaded, instead of only the original Lua standard libraries.
