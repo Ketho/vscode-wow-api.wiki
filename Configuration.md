@@ -20,7 +20,7 @@ Note that workspace settings have [precedence](https://code.visualstudio.com/doc
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays for a setting in the workspace count as existing and would override the user setting.
 
->[!WARNING]
+>[!NOTE]
 When switching between workspace and user settings and vice versa, the old setting will _not_ be automatically cleaned up.
 
 ## Lua runtime
