@@ -29,7 +29,7 @@ If you intend to use deprecated APIs for Classic, the warning and strikethrough 
 ## Classic support
 There is currently no targeted support for Classic Era and Cataclysm Classic. But the hover tooltip will show the current flavors a function exists in.
 
-![](https://github.com/user-attachments/assets/c511f649-164f-4063-8f39-72bb1127b309)
+![](https://github.com/user-attachments/assets/c0ab3c31-79c4-4650-b1e3-88434edd47b7)
 
 ## Workspace detection
 To avoid loading for Lua projects not related to World of Warcraft, there are a couple of measures in place.
