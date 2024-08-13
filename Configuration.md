@@ -1,6 +1,6 @@
 ## Changing settings
 >[!IMPORTANT]
-Any old configurations when toggling settings will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
+Any old configurations after toggling settings will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
 
 > [!TIP]
 It's recommended to edit JSON files directly when cleaning up the configuration, after having changed a setting and restarting VS Code.
