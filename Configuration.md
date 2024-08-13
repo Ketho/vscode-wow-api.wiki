@@ -42,7 +42,7 @@ If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libr
 },
 ```
 
-If `wowAPI.luals.setLuaRuntime` is disabled, then the standard Lua libraries are not replaced and the `Annotations/Lua` folder will not be loaded.
+If `wowAPI.luals.setLuaRuntime` is disabled, then the standard Lua libraries are not replaced and the [Annotations/Lua](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) folder will not be loaded.
 ```json
 "Lua.workspace.library": [
     "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Data",
