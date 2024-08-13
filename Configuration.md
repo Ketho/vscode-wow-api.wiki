@@ -17,13 +17,13 @@ The following LuaLS settings are automatically configured in either workspace or
 
 Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
-- Even empty arrays for a setting in the workspace count as existing and would override the user setting.
+- Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 ### Set Lua Runtime
 If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libraries are replaced by the WoW Lua version.
 ```json
 "Lua.workspace.library": [
-    "~\\vscode-luals\\wow-api\\Annotations",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.5\\Annotations",
 ],
 "Lua.runtime.version": "Lua 5.1",
 "Lua.runtime.builtin": {
