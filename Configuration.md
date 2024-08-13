@@ -1,5 +1,3 @@
-To avoid loading for Lua projects not related to World of Warcraft, there are a couple of measures in place.
-
 ## Changing settings
 >[!WARNING]
 Any old settings will _not_ be automatically cleaned up. This is a hands-off approach to give full control and to avoid messing with any custom settings.
