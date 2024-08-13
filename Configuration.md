@@ -13,7 +13,7 @@ The following LuaLS settings are automatically configured in either workspace or
 - `Lua.runtime.version` (if `wowAPI.luals.setLuaRuntime` is true)
 - `Lua.runtime.builtin` (if `wowAPI.luals.setLuaRuntime` is true)
 
-![](https://github.com/user-attachments/assets/99205990-ab96-4edf-9173-0aad20c50ddd)
+![](https://github.com/user-attachments/assets/8b3969b8-f902-4162-8f22-579d87e510a7)
 
 Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
