@@ -3,9 +3,9 @@
 Any old configurations will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
 
 > [!TIP]
-It's recommended to edit the JSON files directly when cleaning up the configuration, after having changed a setting and restarting vscode.
+It's recommended to edit JSON files directly when cleaning up the configuration, after having changed a setting and restarting vscode.
 
-![](https://github.com/user-attachments/assets/82643feb-261f-4729-881b-a1c15bf16402)
+![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
 ## Configuration scope
 The following LuaLS settings are automatically configured in either workspace or user settings with `wowAPI.luals.configurationScope`.
