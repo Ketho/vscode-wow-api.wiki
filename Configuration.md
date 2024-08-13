@@ -1,6 +1,6 @@
 ## Changing settings
 >[!WARNING]
-Any old settings will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
+Any old configurations will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
 
 > [!TIP]
 It's recommended to edit the JSON files directly when cleaning up the configuration, after having changed a setting and restarting vscode.
