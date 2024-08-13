@@ -1,18 +1,19 @@
 To avoid loading for Lua projects not related to World of Warcraft, there are a couple of measures in place.
 
-## Workspace detection
-This extension will only activate when either:
-- the extension was previously loaded in the workspace.
-    - *details: a `settings.json` with `Lua.workspace.library` containing a path with the substring `wow-api` exists in the workspace.*
-- a [.toc](https://warcraft.wiki.gg/wiki/TOC_format) file exists.
-    - *details: a `.toc` file with the `## Interface:` directive exists in the workspace.*
-- the "Activate WoW API extension" command is used.
+## Changing settings
+>[!WARNING]
+Any old settings will _not_ be automatically cleaned up. This is a hands-off approach to give full control and to avoid messing with any custom settings.
+
+> [!TIP]
+It's recommended to edit the JSON files directly when cleaning up the configuration, after having changed a setting and restarting vscode.
+
+![](https://github.com/user-attachments/assets/82643feb-261f-4729-881b-a1c15bf16402)
 
 ## Configuration scope
-The following LuaLS settings are automatically configured in the workspace by default.
+The following LuaLS settings are automatically configured in either workspace or user settings with `wowAPI.luals.configurationScope`.
 - `Lua.workspace.library`
-- `Lua.runtime.version`
-- `Lua.runtime.builtin`
+- `Lua.runtime.version` (if `wowAPI.luals.setLuaRuntime` is true)
+- `Lua.runtime.builtin` (if `wowAPI.luals.setLuaRuntime` is true)
 
 ![](https://github.com/user-attachments/assets/99205990-ab96-4edf-9173-0aad20c50ddd)
 
@@ -20,14 +21,35 @@ Note that workspace settings have [precedence](https://code.visualstudio.com/doc
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays for a setting in the workspace count as existing and would override the user setting.
 
->[!NOTE]
-When switching between workspace and user settings with `wowAPI.luals.configurationScope` , the old setting will _not_ be automatically cleaned up.
-
-## Lua runtime
-The standard Lua libraries are replaced by setting `Lua.runtime.version` to 5.1 and disabling all its libraries in `Lua.runtime.builtin`, so the WoW Lua version can be loaded.
-
 ### Set Lua Runtime
-Disabling the `wowAPI.luals.setLuaRuntime` option would be useful for users who also have normal Lua code (for e.g. tooling) in the workspace. The old settings will _not_ be automatically cleaned up.
+If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libraries are replaced by the WoW Lua version.
+```json
+"Lua.workspace.library": [
+    "~\\vscode-luals\\wow-api\\Annotations",
+],
+"Lua.runtime.version": "Lua 5.1",
+"Lua.runtime.builtin": {
+    "basic": "disable",
+    "debug": "disable",
+    "io": "disable",
+    "math": "disable",
+    "os": "disable",
+    "package": "disable",
+    "string": "disable",
+    "table": "disable",
+    "utf8": "disable"
+},
+```
 
+If `wowAPI.luals.setLuaRuntime` is disabled, then the standard Lua libraries are not replaced and the `Annotations/Lua` folder will not be loaded.
+```json
+"Lua.workspace.library": [
+    "~\\vscode-luals\\wow-api\\Annotations\\Data",
+    "~\\vscode-luals\\wow-api\\Annotations\\Interface",
+    "~\\vscode-luals\\wow-api\\Annotations\\Libraries",
+    "~\\vscode-luals\\wow-api\\Annotations\\Type",
+    "~\\vscode-luals\\wow-api\\Annotations\\Widget"
+],
+```
 >[!WARNING]
-Actually both Lua and WoW Lua will be loaded, instead of only the Lua standard libraries. Ideally the [`Annotations/Lua`](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) path could be excluded by listing the other folders separately in `Lua.workspace.library`, but this is currently unsupported.
+You will need to remove `Lua.runtime.version` and `Lua.runtime.builtin` manually after disabling this option.
