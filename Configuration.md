@@ -26,7 +26,7 @@ This option was added for users who have both normal and WoW Lua code in their w
 If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libraries are replaced by the WoW Lua version.
 ```json
 "Lua.workspace.library": [
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.5\\Annotations",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations",
 ],
 "Lua.runtime.version": "Lua 5.1",
 "Lua.runtime.builtin": {
