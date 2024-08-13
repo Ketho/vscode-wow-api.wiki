@@ -20,6 +20,9 @@ Note that workspace settings have [precedence](https://code.visualstudio.com/doc
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 ### Set Lua Runtime
+>[!NOTE]
+This option was added for users who have both normal and WoW Lua code in their workspace, e.g. for tooling.
+
 If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libraries are replaced by the WoW Lua version.
 ```json
 "Lua.workspace.library": [
