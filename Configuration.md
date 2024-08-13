@@ -1,5 +1,5 @@
 ## Changing settings
->[!WARNING]
+>[!IMPORTANT]
 Any old configurations will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
 
 > [!TIP]
