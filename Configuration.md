@@ -2,6 +2,9 @@
 > [!TIP]
 It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings.
 
+> [!WARNING]
+The "VS Code part" of the extension only loads when a window with a Lua file is open. So changing settings while the extension is not yet active will result in the extension not properly migrating/updating settings.
+
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
 ## Configuration scope
