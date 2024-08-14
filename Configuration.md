@@ -1,9 +1,6 @@
 ## Changing settings
->[!IMPORTANT]
-Any old configurations after toggling settings will _not_ be automatically cleaned up. This is a hands-off approach to give users full control and to avoid messing with any custom settings.
-
 > [!TIP]
-It's recommended to edit JSON files directly when cleaning up the configuration, after having changed a setting and restarting VS Code.
+It's recommended to verify the JSON files after toggling any of the settings. The extension tries to be smart about it but it can make mistakes.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
@@ -52,5 +49,3 @@ If `wowAPI.luals.setLuaRuntime` is disabled, then the standard Lua libraries are
     "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Widget"
 ],
 ```
->[!WARNING]
-You will need to remove `Lua.runtime.version` and `Lua.runtime.builtin` manually after disabling this option.
