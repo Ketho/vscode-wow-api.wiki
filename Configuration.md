@@ -1,4 +1,8 @@
-## Changing settings
+## Settings
+VS Code has workspace and user settings. Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings, this means that any settings in the workspace will override the respective user setting.  
+- Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
+- Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
+
 > [!TIP]
 It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings.
 
@@ -14,10 +18,6 @@ The following LuaLS settings are automatically configured in either workspace or
 - `Lua.runtime.builtin` (if `wowAPI.luals.setLuaRuntime` is true)
 
 ![](https://github.com/user-attachments/assets/a1d66e1f-6bbf-4d36-8bc7-62f20c11d20d)
-
-Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
-- Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
-- Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 ### Set Lua Runtime
 >[!NOTE]
