@@ -1,6 +1,6 @@
 ## Changing settings
 > [!TIP]
-It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes.
+It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
@@ -23,7 +23,7 @@ This option was added for users who have both normal and WoW Lua code in their w
 If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libraries are replaced by the WoW Lua version.
 ```json
 "Lua.workspace.library": [
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations",
 ],
 "Lua.runtime.version": "Lua 5.1",
 "Lua.runtime.builtin": {
@@ -42,10 +42,10 @@ If `wowAPI.luals.setLuaRuntime` is enabled (default), then the standard Lua libr
 If `wowAPI.luals.setLuaRuntime` is disabled, then the standard Lua libraries are not disabled and the [Annotations/Lua](https://github.com/Ketho/vscode-wow-api/tree/master/Annotations/Lua) folder will not be loaded.
 ```json
 "Lua.workspace.library": [
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Data",
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Interface",
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Libraries",
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Type",
-    "~\\.vscode\\extensions\\ketho.wow-api-0.16.6\\Annotations\\Widget"
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations\\Data",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations\\Interface",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations\\Libraries",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations\\Type",
+    "~\\.vscode\\extensions\\ketho.wow-api-0.16.7\\Annotations\\Widget"
 ],
 ```
