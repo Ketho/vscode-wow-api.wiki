@@ -27,7 +27,7 @@ If you intend to use deprecated APIs for Classic, the warning and strikethrough 
 ![](https://github.com/user-attachments/assets/710c5b4b-614a-4756-9d04-72119a7e0ad7)
 
 ## Classic support
-There is currently no targeted support for Classic Era and Cataclysm Classic. But the hover tooltip will show the current flavors a function exists in.
+There is currently no targeted support for Classic Era and Cataclysm Classic. But the hover tooltip will show the flavors a function exists in.
 
 ![](https://github.com/user-attachments/assets/c0ab3c31-79c4-4650-b1e3-88434edd47b7)
 
