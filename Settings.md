@@ -1,13 +1,13 @@
-## Settings
-VS Code has workspace and user settings. Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings, this means that any settings in the workspace will override the respective user setting.  
+## Workspace vs User settings
+Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings, this means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
-> [!TIP]
-It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings.
-
 > [!WARNING]
 The "VS Code part" of the extension only loads when a window with a Lua file is open. So changing settings while the extension is not yet active will result in the extension not properly migrating/updating settings.
+
+> [!TIP]
+It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
