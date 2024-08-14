@@ -1,6 +1,6 @@
 ## Changing settings
 > [!TIP]
-It's recommended to verify the JSON files after toggling any of the settings. The extension tries to be smart about it but it can make mistakes.
+It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
@@ -10,7 +10,7 @@ The following LuaLS settings are automatically configured in either workspace or
 - `Lua.runtime.version` (if `wowAPI.luals.setLuaRuntime` is true)
 - `Lua.runtime.builtin` (if `wowAPI.luals.setLuaRuntime` is true)
 
-![](https://github.com/user-attachments/assets/8b3969b8-f902-4162-8f22-579d87e510a7)
+![](https://github.com/user-attachments/assets/a1d66e1f-6bbf-4d36-8bc7-62f20c11d20d)
 
 Note that workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings. This means that any settings in the workspace will override the respective user setting.  
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
