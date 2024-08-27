@@ -36,7 +36,7 @@ To avoid loading for Lua projects not related to World of Warcraft, there are a 
 
 This extension will only activate when either:
 - the extension was previously loaded in the workspace.
-    - * a `settings.json` with `Lua.workspace.library` containing a path with the substring `wow-api` exists in the workspace on startup.*
+    - a `settings.json` with `Lua.workspace.library` containing a path with the substring `wow-api` exists in the workspace on startup.*
 - a [.toc](https://warcraft.wiki.gg/wiki/TOC_format) file exists.
-    - * a `.toc` file with the `## Interface:` directive exists in the workspace on startup.*
+    - a `.toc` file with the `## Interface:` directive exists in the workspace on startup.*
 - the "Activate WoW API extension" command is used.
