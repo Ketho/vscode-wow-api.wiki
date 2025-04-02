@@ -4,7 +4,7 @@ Workspace settings have [precedence](https://code.visualstudio.com/docs/getstart
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 > [!IMPORTANT]
-To keep things simple the extension _actively purges_ the relevant Workspace settings when the User settings are used, and vice versa. <br>See [Dev Mode](#dev-mode) to disable this functionality.
+To keep things simple the extension _actively purges_ the relevant Workspace settings when the User settings are used, and vice versa. See [Dev Mode](#dev-mode) to disable this functionality.
 
 You can review the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file in the Command Palette.
 
