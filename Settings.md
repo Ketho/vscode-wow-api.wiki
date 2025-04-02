@@ -26,9 +26,9 @@ If you require full control of these configurations for e.g. the following reaso
 
 By manually adding the `"wowAPI.devMode": true` configuration setting in either the Workspace or User `settings.json` this will tell the extension not to touch any configuration settings. The drawback is you will have to keep the extension version in the paths manually updated.
 
-Reference example of the configuration settings:
+### Reference examples
+The default configuration: The Lua from LuaLS is replaced with our own version, and all folders are loaded.
 ```json
-    "wowAPI.devMode": true,
     "Lua.runtime.version": "Lua 5.1",
     "Lua.runtime.builtin": {
         "basic": "disable",
@@ -42,11 +42,17 @@ Reference example of the configuration settings:
         "utf8": "disable"
     },
     "Lua.workspace.library": [
+        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations",
+    ],
+```
+
+Dev Mode is enabled, Lua is not replaced and the `Lua` and `FramexmlAnnotations` folders are excluded.
+```json
+    "wowAPI.devMode": true,
+    "Lua.workspace.library": [
         "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Core",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\FramexmlAnnotations",
         "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Interface",
         "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Libraries",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Lua",
     ],
 ```
 
