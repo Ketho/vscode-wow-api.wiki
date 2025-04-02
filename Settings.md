@@ -22,7 +22,6 @@ The following LuaLS settings are automatically configured in either workspace or
 If you require full control of these configurations for e.g. the following reasons:
 - You want to choose which (sub)folders are added to `Lua.workspace.library`
 - You have other Lua code and do not want to be restricted to the WoW version of Lua 5.1
-- You use both Workspace settings, and User settings as a default fallback. Which then my apologies for actively purging either of the settings.
 
 By manually adding the `"wowAPI.devMode": true` configuration setting in either the Workspace or User `settings.json` this will tell the extension not to touch any configuration settings. The drawback is you will have to keep the extension version in the paths manually updated.
 
