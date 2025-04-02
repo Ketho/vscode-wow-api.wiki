@@ -20,7 +20,7 @@ The following LuaLS settings are automatically configured in either workspace or
 
 ## Dev Mode
 If you require full control of the configurations for e.g. the following reasons:
-- You want full control which (sub)folders are added to `Lua.workspace.library`
+- You want to choose which (sub)folders are added to `Lua.workspace.library`
 - You have other Lua code and do not want to be restricted to the WoW version of Lua 5.1
 - You have an advanced setup that requires mixing both Workspace and User configurations
 
