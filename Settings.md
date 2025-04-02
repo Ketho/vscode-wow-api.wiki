@@ -8,7 +8,7 @@ You can review the [settings.json](https://code.visualstudio.com/docs/configure/
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
 ## Configuration scope
-The following LuaLS settings are automatically configured in either workspace or user settings with `wowAPI.luals.configurationScope`.
+The following LuaLS settings are automatically configured in either workspace or user settings according to `wowAPI.luals.configurationScope`.
 - `Lua.workspace.library`
 - `Lua.runtime.version`
 - `Lua.runtime.builtin`
