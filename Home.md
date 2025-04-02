@@ -1,4 +1,9 @@
 # Frequently Asked Questions
+- **Q:** I want the extension to _always_ load when opening Lua files instead of only for AddOns!
+- **A:** Switch to User settings by setting the `Configuration scope` option to `User`, and activate the extension once with the `Activate WoW API extension` command or by opening an addon folder in the workspace.
+
+![](https://github.com/user-attachments/assets/9843c7cd-e9ad-40a4-82de-022f83c74ed1)
+
 ## AddOn namespace
 The [AddOn namespace](https://warcraft.wiki.gg/wiki/Using_the_AddOn_namespace) needs to be annotated with [@class](https://luals.github.io/wiki/annotations/#class) in each file. This way the language server knows about the shared table and also allows you to mutate it.
 
