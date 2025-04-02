@@ -4,10 +4,9 @@ Workspace settings have [precedence](https://code.visualstudio.com/docs/getstart
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 > [!IMPORTANT]
-To keep things simple the extension _actively purges_ the relevant Workspace settings when the User settings are used, and vice versa. See [Dev Mode](#dev-mode) to disable this functionality.
+To keep things simple the extension _actively purges_ the relevant Workspace settings when the User settings are used, and vice versa. <br>See [Dev Mode](#dev-mode) to disable this functionality.
 
-> [!TIP]
-It's recommended to verify the JSON files after toggling the extension settings. The extension tries to be smart about it but it can make mistakes when migrating settings between workspace and user settings. Restarting VS Code might solve some of these issues.
+You can review the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file in the Command Palette.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
