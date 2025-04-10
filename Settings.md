@@ -35,7 +35,7 @@ The default configuration: The Lua from LuaLS is replaced with our own version, 
     ],
 ```
 
-Dev Mode is enabled, Lua is not replaced and the `Lua` and `Framexml` folders are excluded.
+Dev Mode is enabled, Lua is not replaced and the `Lua` and `FrameXML` folders are excluded.
 ```json
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
