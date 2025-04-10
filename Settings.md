@@ -39,7 +39,6 @@ Dev Mode is enabled, Lua is not replaced and the `Lua` and `FramexmlAnnotations`
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
         "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Core",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Interface",
         "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Libraries",
     ],
 ```
