@@ -29,8 +29,9 @@ The default configuration: The Lua from LuaLS is replaced with our own version, 
         "table": "disable",
         "utf8": "disable"
     },
+    "Lua.type.weakUnionCheck": true,
     "Lua.workspace.library": [
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.0\\Annotations",
     ],
 ```
 
@@ -38,8 +39,8 @@ Dev Mode is enabled, Lua is not replaced and the `Lua` and `Framexml` folders ar
 ```json
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Core",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.19.0\\Annotations\\Libraries",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.0\\Annotations\\Core",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.0\\Annotations\\Libraries",
     ],
 ```
 
