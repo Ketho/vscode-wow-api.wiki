@@ -1,9 +1,3 @@
-# Frequently Asked Questions
-- **Q:** I want the extension to _always_ load when opening Lua files instead of only for AddOns!
-- **A:** Switch to User settings by setting the `Configuration scope` option to `User`, and activate the extension once with the `Activate WoW API extension` command or by opening an addon folder in the workspace.
-
-![](https://github.com/user-attachments/assets/9843c7cd-e9ad-40a4-82de-022f83c74ed1)
-
 ## AddOn namespace
 The [AddOn namespace](https://warcraft.wiki.gg/wiki/Using_the_AddOn_namespace) needs to be annotated with [@class](https://luals.github.io/wiki/annotations/#class) in each file. This way the language server knows about the shared table and also allows you to mutate it.
 
@@ -36,16 +30,6 @@ There is currently no targeted support for Classic Era and Cataclysm Classic. Bu
 
 ![](https://github.com/user-attachments/assets/c0ab3c31-79c4-4650-b1e3-88434edd47b7)
 
-## Workspace detection
-To avoid loading for Lua projects not related to World of Warcraft, there are a couple of measures in place.
-
-This extension will only activate when either:
-- the extension was previously loaded in the workspace.
-    - *a `settings.json` with `Lua.workspace.library` containing a path with the substring `wow-api` exists in the workspace on startup.*
-- a [.toc](https://warcraft.wiki.gg/wiki/TOC_format) file exists.
-    - *a `.toc` file with the `## Interface:` directive exists in the workspace on startup.*
-- the "Activate WoW API extension" command is used.
-
 ## Contributing
 The extension *reflects* the state of the wiki, so if you create/update the wiki pages, it will be updated in the extension on the next release. Only functions on https://warcraft.wiki.gg/wiki/World_of_Warcraft_API which are not documented in [Blizzard_APIDocumentationGenerated](https://github.com/Gethe/wow-ui-source/tree/live/Interface/AddOns/Blizzard_APIDocumentationGenerated) will be synchronized.
 
@@ -71,7 +55,7 @@ function UnitLevel(unit) end
 -->
 ```
 
-### Developing
+## Developing
 - Linux: Refer to [SETUP.md](SETUP.md) if you want to run the Lua scripts which generate the documentation.
 - Windows: I personally use LuaRocks on Windows but currently in the process of switching to WSL
   - https://ketho.github.io/2024/07/04/luarocks-on-windows/
@@ -87,10 +71,10 @@ function UnitLevel(unit) end
 - [Wowprogramming](https://wowprogramming.com/) - [jnwhiteh](https://twitter.com/jnwhiteh)
 - [WoW.tools](https://wow.tools/) - [Marlamin](https://github.com/Marlamin)  
 &nbsp;
-- **VS Code extension**: [ChrisKader](https://github.com/ChrisKader), [DakJaniels](https://github.com/DakJaniels), [thatnerdjosh](https://github.com/thatnerdjosh), [Yuyuli](https://www.curseforge.com/members/yuyuli)
+- **VS Code extension**: [ChrisKader](https://github.com/ChrisKader), [DakJaniels](https://github.com/DakJaniels), [thatnerdjosh](https://github.com/thatnerdjosh)
 - **Annotations**: [Kozoaku](https://github.com/Kozoaku), [Numy](https://github.com/Numynum), [Oppzippy](https://github.com/Oppzippy), [Snakybo](https://github.com/Snakybo), [Torhal](https://github.com/Torhal), [Wutname](https://github.com/Wutname1)
 - **FrameXML mirrors**: [funkydude](https://github.com/funkydude), [Gethe](https://github.com/Gethe), [Meorawr](https://github.com/Meorawr), [Tekkub](https://github.com/tekkub)
-- **Warcraft Wiki editors**: [DahkCeles](https://www.curseforge.com/members/dahkceles/projects), [Foxlit](https://www.townlong-yak.com/), [Iriel](https://warcraft.wiki.gg/wiki/Iriel), [Xelnath](https://warcraft.wiki.gg/wiki/Alexander_Brazie), [Numy](https://github.com/Numynum), [plusmouse](https://github.com/plusmouse)  
+- **Warcraft Wiki editors**: [DahkCeles](https://www.curseforge.com/members/dahkceles/projects), [Foxlit](https://www.townlong-yak.com/), [Iriel](https://warcraft.wiki.gg/wiki/Iriel), [Numy](https://github.com/Numynum), [plusmouse](https://github.com/plusmouse), [Xelnath](https://warcraft.wiki.gg/wiki/Alexander_Brazie)  
 &nbsp;
 - **Algalon & Datamine**: [Ghost](https://github.com/Ghostopheles)
 - **BlizzardInterfaceResources**: [Resike](https://github.com/Resike)
