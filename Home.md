@@ -45,3 +45,33 @@ This extension will only activate when either:
 - a [.toc](https://warcraft.wiki.gg/wiki/TOC_format) file exists.
     - *a `.toc` file with the `## Interface:` directive exists in the workspace on startup.*
 - the "Activate WoW API extension" command is used.
+
+## Contributing
+The extension *reflects* the state of the wiki, so if you create/update the wiki pages, it will be updated in the extension on the next release. Only functions on https://warcraft.wiki.gg/wiki/World_of_Warcraft_API which are not documented in [Blizzard_APIDocumentationGenerated](https://github.com/Gethe/wow-ui-source/tree/live/Interface/AddOns/Blizzard_APIDocumentationGenerated) will be synchronized.
+
+For example [UnitLevel](https://warcraft.wiki.gg/wiki/API_UnitLevel) would be documented like so.
+```lua
+{{wowapi}}
+Returns the level of the unit.
+ level = UnitLevel(unit)
+
+==Arguments==
+:;unit:{{apitype|UnitToken}}
+
+==Returns==
+:;level:{{apitype|number}}
+```
+
+Alternatively, the script will look for a commented block in the wikitext of the API pages.
+```lua
+<!-- luals
+---@param unit UnitToken
+---@return number level
+function UnitLevel(unit) end
+-->
+```
+
+### Developing
+- Linux: Refer to [SETUP.md](SETUP.md) if you want to run the Lua scripts which generate the documentation.
+- Windows: I personally use LuaRocks on Windows but currently in the process of switching to WSL
+  - https://ketho.github.io/2024/07/04/luarocks-on-windows/
