@@ -76,12 +76,6 @@ function UnitLevel(unit) end
 - **FrameXML mirrors**: [funkydude](https://github.com/funkydude), [Gethe](https://github.com/Gethe), [Meorawr](https://github.com/Meorawr), [Tekkub](https://github.com/tekkub)
 - **Warcraft Wiki editors**: [DahkCeles](https://www.curseforge.com/members/dahkceles/projects), [Foxlit](https://www.townlong-yak.com/), [Iriel](https://warcraft.wiki.gg/wiki/Iriel), [Numy](https://github.com/Numynum), [plusmouse](https://github.com/plusmouse), [Xelnath](https://warcraft.wiki.gg/wiki/Alexander_Brazie)  
 &nbsp;
-- **Algalon & Datamine**: [Ghost](https://github.com/Ghostopheles)
-- **BlizzardInterfaceResources**: [Resike](https://github.com/Resike)
-- **DeadlyBossMods**: [Tandanu](https://github.com/emmericp), [MysticalOS](https://github.com/MysticalOS)
-- **IntelliJ-IDEA-Lua-IDE-WoW-API**: [Ellypse](https://github.com/Ellypse)
-- **WeakAuras**: [Buds](https://github.com/mrbuds), [Stanzilla](https://github.com/Stanzilla)  
-&nbsp;
 - [Andols](https://www.curseforge.com/members/andols/projects) for helping out with LuaSocket on Windows
 - [ChrisKader](https://github.com/ChrisKade) for work on the extension and improving LuaLS annotations
 - [Cidan](https://github.com/Cidan) for advocating LuaLS types and career advice
