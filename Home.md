@@ -75,3 +75,37 @@ function UnitLevel(unit) end
 - Linux: Refer to [SETUP.md](SETUP.md) if you want to run the Lua scripts which generate the documentation.
 - Windows: I personally use LuaRocks on Windows but currently in the process of switching to WSL
   - https://ketho.github.io/2024/07/04/luarocks-on-windows/
+
+## Acknowledgements
+- [Blizzard Entertainment](https://www.blizzard.com/)
+- [LuaLS](https://github.com/LuaLS/lua-language-server) - [Sumneko](https://github.com/Sumneko), [carsakiller](https://github.com/carsakiller)
+- [Townlong Yak](https://www.townlong-yak.com/) - [Foxlit](https://www.townlong-yak.com/)
+- [Wago Tools](https://wago.tools/) - [QartemisT](https://github.com/QartemisT)
+- [Warcraft Wiki](https://warcraft.wiki.gg/) - [Kaydeethree](https://github.com/kaydeethree), [Surafbrov](https://warcraft.wiki.gg/wiki/User:Surafbrov)
+- [WowAce](https://www.wowace.com/) - Kaelten
+- [WoWInterface](https://wowinterface.com/) - [Cairenn](https://www.wowinterface.com/forums/member.php?u=6)
+- [Wowprogramming](https://wowprogramming.com/) - [jnwhiteh](https://twitter.com/jnwhiteh)
+- [WoW.tools](https://wow.tools/) - [Marlamin](https://github.com/Marlamin)  
+&nbsp;
+- **VS Code extension**: [ChrisKader](https://github.com/ChrisKader), [DakJaniels](https://github.com/DakJaniels), [thatnerdjosh](https://github.com/thatnerdjosh), [Yuyuli](https://www.curseforge.com/members/yuyuli)
+- **Annotations**: [Kozoaku](https://github.com/Kozoaku), [Numy](https://github.com/Numynum), [Oppzippy](https://github.com/Oppzippy), [Snakybo](https://github.com/Snakybo), [Torhal](https://github.com/Torhal), [Wutname](https://github.com/Wutname1)
+- **FrameXML mirrors**: [funkydude](https://github.com/funkydude), [Gethe](https://github.com/Gethe), [Meorawr](https://github.com/Meorawr), [Tekkub](https://github.com/tekkub)
+- **Warcraft Wiki editors**: [DahkCeles](https://www.curseforge.com/members/dahkceles/projects), [Foxlit](https://www.townlong-yak.com/), [Iriel](https://warcraft.wiki.gg/wiki/Iriel), [Xelnath](https://warcraft.wiki.gg/wiki/Alexander_Brazie), [Numy](https://github.com/Numynum), [plusmouse](https://github.com/plusmouse)  
+&nbsp;
+- **Algalon & Datamine**: [Ghost](https://github.com/Ghostopheles)
+- **BlizzardInterfaceResources**: [Resike](https://github.com/Resike)
+- **DeadlyBossMods**: [Tandanu](https://github.com/emmericp), [MysticalOS](https://github.com/MysticalOS)
+- **IntelliJ-IDEA-Lua-IDE-WoW-API**: [Ellypse](https://github.com/Ellypse)
+- **WeakAuras**: [Buds](https://github.com/mrbuds), [Stanzilla](https://github.com/Stanzilla)  
+&nbsp;
+- [Andols](https://www.curseforge.com/members/andols/projects) for helping out with LuaSocket on Windows
+- [ChrisKader](https://github.com/ChrisKade) for work on the extension and improving LuaLS annotations
+- [Cidan](https://github.com/Cidan) for advocating LuaLS types and career advice
+- [DahkCeles](https://www.curseforge.com/members/dahkceles/projects) for collaborating on the wiki and writing templates
+- [Ferronn](https://github.com/ferronn-dev) for his crazy rabbit hole wowless project
+- [Foxlit](https://www.townlong-yak.com/) for LuaDBC and developing Townlong Yak
+- [Meorawr](https://github.com/Meorawr) 💙
+- [Nevcairiel](https://github.com/Nevcairiel) for Ace3 and posting on WowAce threads
+- [Numy](https://github.com/Numynum) for generating LuaLS annotations and documenting WoW API
+- [Stanzilla](https://github.com/Stanzilla) for always supporting and getting us on beta lists
+- [Yuyuli](https://www.curseforge.com/members/yuyuli) for kickstarting the initial EmmyLua project
