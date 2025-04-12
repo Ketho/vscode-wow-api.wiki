@@ -29,7 +29,6 @@ The default configuration: The Lua runtime is replaced with our own version, and
         "table": "disable",
         "utf8": "disable"
     },
-    "Lua.type.weakUnionCheck": true,
     "Lua.workspace.library": [
         "~\\.vscode\\extensions\\ketho.wow-api-0.20.0\\Annotations",
     ],
