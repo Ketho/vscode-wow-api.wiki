@@ -3,7 +3,7 @@ Workspace settings have [precedence](https://code.visualstudio.com/docs/getstart
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
-You can review the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file in the Command Palette.
+You can review the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file via the Command Palette.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
