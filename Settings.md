@@ -38,11 +38,11 @@ Dev Mode is enabled, the Lua runtime is not replaced and the `Core/Lua`, `Core/F
 ```json
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core\\Blizzard_APIDocumentationGenerated",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core\\Data",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core\\Libraries",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core\\Type",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core\\Widget",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core\\Blizzard_APIDocumentationGenerated",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core\\Data",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core\\Libraries",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core\\Type",
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core\\Widget",
     ],
 ```
 
