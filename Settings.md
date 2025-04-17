@@ -30,12 +30,11 @@ The default configuration: The Lua runtime is replaced with our own version, and
         "utf8": "disable"
     },
     "Lua.workspace.library": [
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\Core",
-        "~\\.vscode\\extensions\\ketho.wow-api-0.20.2\\Annotations\\FrameXML\\Manual"
+        "~\\.vscode\\extensions\\ketho.wow-api-0.20.4\\Annotations\\Core",
     ],
 ```
 
-Dev Mode is enabled, the Lua runtime is not replaced and the `Core/Lua` and `FrameXML` folders are excluded.
+Dev Mode is enabled, the Lua runtime is not replaced and the `Core/Lua`, `Core/FrameXML` and `FrameXML` folders are excluded.
 ```json
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
