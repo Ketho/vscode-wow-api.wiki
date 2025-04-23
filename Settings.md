@@ -34,7 +34,7 @@ The default configuration: The Lua runtime is replaced with our own version, and
     ],
 ```
 
-Dev Mode is enabled, the Lua runtime is not replaced and the `Core/Lua`, `Core/FrameXML` and `FrameXML` folders are excluded.
+Dev Mode is enabled, the Lua runtime is not replaced and the `Core/Lua` and `Core/FrameXML` folders are excluded.
 ```json
     "wowAPI.devMode": true,
     "Lua.workspace.library": [
