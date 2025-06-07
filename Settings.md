@@ -15,7 +15,7 @@ If you require full control of these configurations for e.g. the following reaso
 By manually adding the `"wowAPI.devMode": true` configuration setting in either the Workspace or User `settings.json` this will tell the extension not to touch any configuration settings. The drawback is you will have to keep the extension version in the paths manually updated.
 
 ### Reference examples
-The default configuration: The Lua runtime is replaced with our own version, and all folders in `Core` are loaded.
+The default configuration: The Lua runtime is replaced with our own version, and all folders in `Annotations/Core` are loaded.
 ```json
     "Lua.runtime.version": "Lua 5.1",
     "Lua.runtime.builtin": {
