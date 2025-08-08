@@ -24,7 +24,7 @@ If you're using User settings, but you also have a project that needs to use Wor
 
 - How the settings should look like for a project with Workspace settings:
 
-<img width="1309" height="263" alt="image" src="https://github.com/user-attachments/assets/880dbbd1-7588-4f2e-a3e0-3367395e9cd8" />
+<img width="655" height="529" alt="image" src="https://github.com/user-attachments/assets/117308eb-f194-4269-878e-be652777af29" />
 
 - And in the workspace/user settings.json:
 
