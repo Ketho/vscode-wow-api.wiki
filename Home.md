@@ -30,6 +30,9 @@ There is currently no targeted support for Classic Era and Cataclysm Classic. Bu
 
 ![](https://github.com/user-attachments/assets/c0ab3c31-79c4-4650-b1e3-88434edd47b7)
 
+## Settings
+Settings are by default saved in the Workspace `settings.json`, see the [Settings](https://github.com/Ketho/vscode-wow-api/wiki/Settings) page for more information.
+
 ## Contributing
 The extension *reflects* the state of the wiki, so if you create/update the wiki pages, it will be updated in the extension on the next release. Only functions on https://warcraft.wiki.gg/wiki/World_of_Warcraft_API which are not documented in [Blizzard_APIDocumentationGenerated](https://github.com/Gethe/wow-ui-source/tree/live/Interface/AddOns/Blizzard_APIDocumentationGenerated) will be synchronized.
 
