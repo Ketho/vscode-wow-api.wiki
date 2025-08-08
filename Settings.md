@@ -1,6 +1,6 @@
 # [Workspace vs User settings](https://code.visualstudio.com/docs/configure/settings)
 - Workspace settings only affect the workspace.
-- User settings are set globally and affect all your workspaces/projects.
+- User settings are set globally and affect all your workspaces/projects, if there is not a workspace setting.
 
 The extension provides a "Configuration Scope" setting to automatically configure certain LuaLS settings in Workspace or User settings.
 
