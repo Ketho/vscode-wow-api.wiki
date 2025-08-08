@@ -6,10 +6,10 @@ The extension provides a "Configuration Scope" setting to configure certain LuaL
 <img width="438" height="193" alt="image" src="https://github.com/user-attachments/assets/352f7687-42cd-4c30-8c11-1a9be2faa1b7" />
 
 ## Precedence
-> [!IMPORTANT]  
-> Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over User settings, this means that any settings in the workspace will override the respective user setting.
-- Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
-- Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
+Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over User settings, this means that any settings in the workspace will override the respective user setting.
+> [!NOTE]  
+> - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
+> - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
 ## settings.json
 
