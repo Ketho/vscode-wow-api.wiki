@@ -56,9 +56,7 @@ function UnitLevel(unit) end
 ```
 
 ## Developing
-- Linux: Refer to [SETUP.md](https://github.com/Ketho/vscode-wow-api/blob/master/SETUP.md) if you want to run the Lua scripts which generate the documentation.
-- Windows: I personally use LuaRocks on Windows but currently in the process of switching to WSL
-  - https://ketho.github.io/2024/07/04/luarocks-on-windows/
+- Refer to [SETUP.md](https://github.com/Ketho/vscode-wow-api/blob/master/SETUP.md) if you want to generate the LuaLS annotations yourself and contribute to development.
 
 ## Acknowledgements
 - [Blizzard Entertainment](https://www.blizzard.com/)
