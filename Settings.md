@@ -1,18 +1,32 @@
-## Workspace vs User settings
-Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over user settings, this means that any settings in the workspace will override the respective user setting.
+# Workspace vs User settings
+The extension provides a "Configuration Scope" setting to configure certain LuaLS settings in the Workspace or User settings.
+- Workspace settings only affect the workspace.
+- User settings are set globally and affect all your workspaces/projects.
+
+<img width="438" height="193" alt="image" src="https://github.com/user-attachments/assets/352f7687-42cd-4c30-8c11-1a9be2faa1b7" />
+
+## Precedence
+> [!IMPORTANT]  
+> Workspace settings have [precedence](https://code.visualstudio.com/docs/getstarted/settings#_settings-precedence) over User settings, this means that any settings in the workspace will override the respective user setting.
 - Workspace and user settings are not merged; either a specific workspace setting gets used (if it exists), or the user setting.
 - Even empty arrays like `"Lua.workspace.library": []` will override the user setting.
 
-You can review the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file via the Command Palette.
+## settings.json
+
+Besides opening the settings UI, you can also edit the [settings.json](https://code.visualstudio.com/docs/configure/settings#_settings-json-file) file via the Command Palette.
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
-### Mixing projects
-If you have `"wowAPI.luals.configurationScope": "User"` in your User settings, but also a project that uses Workspace settings, then the one with workspace settings needs to explicitly have `"wowAPI.luals.configurationScope": "Workspace"` defined in the workspace. (Otherwise the extension assumes you want User settings and you will lose any workspace settings.)
+## Mixing projects
+If you're using User settings, but you also have a project that needs to use Workspace settings, then that one needs to explicitly have `"wowAPI.luals.configurationScope": "Workspace"` defined in the workspace.
 
-- A minimal example how the project with Workspace settings should look like:
+(Otherwise the extension assumes you want User settings in all of your projects and you will keep losing most workspace settings.)
 
-<img width="657" height="343" alt="image" src="https://github.com/user-attachments/assets/9af6a0ab-b6e2-4348-872d-2fc48fefe6a7" />
+- How the settings should look like for a project with Workspace settings:
+
+<img width="655" height="529" alt="image" src="https://github.com/user-attachments/assets/117308eb-f194-4269-878e-be652777af29" />
+
+- and in the workspace/user settings.json:
 
 <img width="673" height="454" alt="image" src="https://github.com/user-attachments/assets/9326ebbc-0ecd-4eb6-ba86-f7b28d465602" />
 
