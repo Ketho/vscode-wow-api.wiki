@@ -7,6 +7,15 @@ You can review the [settings.json](https://code.visualstudio.com/docs/configure/
 
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
+### Mixing projects
+If you have User settings set to  but also a project that uses Workspace settings, then the one with workspace settings needs to explicitly have `"wowAPI.luals.configurationScope": "Workspace"` defined in the workspace. (Otherwise the extension assumes you want User settings and you will lose any workspace settings.)
+
+<img width="657" height="343" alt="image" src="https://github.com/user-attachments/assets/9af6a0ab-b6e2-4348-872d-2fc48fefe6a7" />
+
+Which will minimally look this in the settings JSON for the workspace project.
+
+<img width="673" height="454" alt="image" src="https://github.com/user-attachments/assets/9326ebbc-0ecd-4eb6-ba86-f7b28d465602" />
+
 ## Dev Mode
 If you require full control of these configurations for e.g. the following reasons:
 - You want to choose which (sub)folders are added to `Lua.workspace.library`
