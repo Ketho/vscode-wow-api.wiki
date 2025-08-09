@@ -19,7 +19,7 @@ Besides opening the settings UI, you can also edit the [settings.json](https://c
 ![](https://github.com/user-attachments/assets/e8b4ae42-3252-4d89-a5f4-0eabbd0bb121)
 
 ## Mixing projects
-If you're using User settings, but you also have a projects that need to use Workspace settings, then they need to explicitly have `"wowAPI.luals.configurationScope": "Workspace"` defined in the workspace.
+If you're using User settings, but you also have projects that need to use Workspace settings, then they need to explicitly have `"wowAPI.luals.configurationScope": "Workspace"` defined in the workspace.
 
 (Otherwise the extension assumes you want User settings in all of your projects and you will keep losing most workspace settings.)
 
