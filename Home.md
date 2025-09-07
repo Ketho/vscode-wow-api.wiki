@@ -58,8 +58,8 @@ function UnitLevel(unit) end
 -->
 ```
 
-## Developing
-- Refer to [SETUP.md](https://github.com/Ketho/vscode-wow-api/blob/master/SETUP.md) if you want to generate the LuaLS annotations yourself and contribute to development.
+## Development
+- Refer to [SETUP.md](https://github.com/Ketho/vscode-wow-api/blob/master/SETUP.md) if you want to generate the LuaLS annotations yourself and/or contribute to development.
 
 ## Acknowledgements
 - [Blizzard Entertainment](https://www.blizzard.com/)
