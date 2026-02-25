@@ -40,7 +40,7 @@ For example [UnitLevel](https://warcraft.wiki.gg/wiki/API_UnitLevel) would be do
 ```lua
 {{wowapi}}
 Returns the level of the unit.
- level = UnitLevel(unit)
+{{apisig|level {{=}} UnitLevel(unit)}}
 
 ==Arguments==
 :;unit:{{apitype|UnitToken}}
